@@ -15,3 +15,9 @@ This project is fully containerized using **Docker**, ensuring that it can be re
 git clone https://github.com/jp4589-lang/HW2-CIFAR10-CNN-API.git
 cd HW2
 ```
+
+### 2. Build and run with Docker
+```bash
+docker build -t hw2-cifar10-api .
+docker run -p 8000:80 hw2-cifar10-api
+```
